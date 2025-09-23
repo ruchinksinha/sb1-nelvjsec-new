@@ -9,7 +9,7 @@ COPY package*.json ./
 
 # Install dependencies
 #RUN npm ci
-RUN npm install --omit=dev
+RUN npm install
 
 # Copy source code
 COPY . .
